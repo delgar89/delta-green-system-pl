@@ -16,7 +16,7 @@ Po polsku są:
 
 Kryptonim wylosujesz makrem „Wylosuj kryptonim operacji” z kompendium systemu albo poleceniem `/operacja` na czacie.
 
-Kompendia są przetłumaczone w całości. Interfejs systemu nie należy do tego modułu, a jego pełne tłumaczenie [czeka na dodanie do systemu](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/pull/480).
+Kompendia są przetłumaczone w całości. Polski interfejs (karta Agenta, okna i komunikaty) jest już w samym systemie Delta Green. Aktualizuję go [bezpośrednio w systemie](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system), a nie w tym module.
 
 ## Wymagane moduły
 * [Babele](https://foundryvtt.com/packages/babele): wyświetla polskie teksty w kompendiach, bez niego tłumaczenie nie działa
