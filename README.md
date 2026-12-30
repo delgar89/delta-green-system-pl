@@ -22,8 +22,10 @@ Kompendia są przetłumaczone w całości. Polski interfejs (karta Agenta, okna 
 * [Babele](https://foundryvtt.com/packages/babele): wyświetla polskie teksty w kompendiach, bez niego tłumaczenie nie działa
 * [Polska wersja Foundry (Core)](https://foundryvtt.com/packages/PolishCore) (zalecany): tłumaczy samo Foundry VTT, czyli menu, ustawienia i okna programu
 
-## Inne moduły
-* [Polska wersja D&D 5e / 5.5e](https://foundryvtt.com/packages/dnd5e_pl): tłumaczy system D&D i kompendia SRD
+## Inne moje moduły
+* [Polska wersja D&D 5e / 5.5e](https://foundryvtt.com/packages/dnd5e_pl) (współautor): tłumaczy system D&D i kompendia SRD
+* [Hotbar Autohide](https://foundryvtt.com/packages/hotbar-autohide): chowa pasek makr i pokazuje go po najechaniu myszą na dół ekranu
+* [Camera Tweaks](https://foundryvtt.com/packages/camera-tweaks): ukrywa ikonę wyciszonego mikrofonu i własną kamerę, włącza pełny ekran
 
 ## Podziękowania i prawa
 
