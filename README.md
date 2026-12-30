@@ -32,8 +32,7 @@ Potrzebujesz Foundry VTT v14 z językiem ustawionym na polski i systemu Delta Gr
 * [Polska wersja Foundry (Core)](https://foundryvtt.com/packages/PolishCore): polski interfejs samego Foundry VTT, polecany do tego modułu
 * [Polska wersja D&D 5e / 5.5e](https://foundryvtt.com/packages/dnd5e_pl): inny moduł wspierany przez autora, z systemem D&D i kompendiami SRD
 
-## Autorzy i prawa
-Tłumaczenie jest dziełem [delgar89](https://github.com/delgar89).
+## Podziękowania i prawa
 
 Dziękuję autorom systemu Delta Green dla Foundry VTT, w tym [TheLastScrub](https://github.com/TheLastScrub) i [jalensailin](https://github.com/jalensailin). Gotowi Agenci pochodzą z generatora [DGGen](https://github.com/jimstorch/DGGen) autorstwa [jimstorch](https://github.com/jimstorch), a tabele kryptonimów opierają się na tabelach z konta [Travern](https://www.reddit.com/user/Travern) na Reddicie. Licencja systemu jest w pliku [LICENSE-system.txt](LICENSE-system.txt).
 
