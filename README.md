@@ -42,9 +42,9 @@ Babele nie musisz szukać osobno. Jeśli go nie masz, Foundry samo zaproponuje j
 * [Polska wersja D&D 5e / 5.5e](https://foundryvtt.com/packages/dnd5e_pl): polskie tłumaczenie systemu D&D i kompendiów SRD
 
 ## Autorzy
-Tłumaczenie przygotował [delgar89](https://github.com/delgar89).
+Tłumaczenie jest dziełem [delgar89](https://github.com/delgar89).
 
-Dziękuję autorom systemu Delta Green dla Foundry VTT, w tym TheLastScrub i jalensailin. Gotowi Agenci pochodzą z generatora, który stworzył jimstorch, a tabele kryptonimów przygotował Travern.
+Dziękuję autorom systemu Delta Green dla Foundry VTT, w tym TheLastScrub i jalensailin. Gotowi Agenci pochodzą z generatora [DGGen](https://github.com/jimstorch/DGGen) autorstwa jimstorch, a tabele kryptonimów są autorstwa Travern.
 
 ## Prawa
 To nieoficjalny, darmowy projekt fanowski. Delta Green jest własnością Delta Green Partnership, a prawa do polskich opisów mają ich właściciele. Licencja systemu jest w pliku `LICENSE-system.txt`.
