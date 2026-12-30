@@ -28,11 +28,6 @@ Moduł dodaje również polecenie `/operacja`, które losuje na czacie polski kr
 ## Inne moduły wspierane przez autora
 * [Polska wersja D&D 5e / 5.5e](https://foundryvtt.com/packages/dnd5e_pl): polskie tłumaczenie systemu D&D i kompendiów SRD
 
-## Jak to działa
-Moduł nie dodaje osobnych kompendiów. Babele pokazuje polskie teksty w oryginalnych kompendiach systemu, więc liczby, ikony i odnośniki pochodzą zawsze z systemu. Przedmioty i Agenci skopiowani do świata przed włączeniem modułu zostają po angielsku.
-
-Agenci dodani do świata dostają na karcie „Atak bez broni”. W kompendiach ten wpis nazywa się nadal `Unarmed Attack`, bo system szuka go tam po angielskiej nazwie.
-
 ## Kryptonimy operacji
 Kryptonim losuje makro „Wylosuj kryptonim operacji” z kompendium systemu albo polecenie `/operacja` na czacie.
 
