@@ -1,8 +1,20 @@
-# Delta Green PL: kompendia systemu
+# Polskie tłumaczenie kompendiów systemu Delta Green
+![GitHub Downloads (all assets, latest release)](https://img.shields.io/github/downloads/delgar89/delta-green-system-pl/latest/total)
+![GitHub Release](https://img.shields.io/github/v/release/delgar89/delta-green-system-pl)
 
-Moduł do Foundry VTT 14, który tłumaczy na polski kompendia systemu [Delta Green](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system) 2.0.1.
+Moduł zawiera kompletne spolszczenie kompendiów dołączonych do systemu **[Delta Green](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system)** dla Foundry VTT.  
+Przekład obejmuje broń palną, pancerz, broń do walki wręcz, 1001 gotowych Agentów oraz tabele i makro generatora kryptonimów operacji.
 
-Tłumaczy broń palną, pancerz, broń do walki wręcz, 1001 gotowych Agentów oraz tabele i makro generatora kryptonimów operacji.
+Moduł dodaje również polecenie `/operacja`, które losuje na czacie polski kryptonim z poprawną odmianą, na przykład „Czerwona Mgła” albo „Szept Cienia”.
+
+## Status tłumaczenia
+* **Kompendia systemu:** 100% ukończone
+* **Core (interfejs i mechanika systemu):** poza tym modułem, tłumaczenie jest częścią samego systemu
+
+## Kompatybilność
+* **System gry:** `deltagreen` v2.0.1
+* **Foundry VTT:** v14
+* **Wymagany moduł:** [Babele](https://foundryvtt.com/packages/babele) v2.9.0+
 
 ## Instalacja
 1. W Foundry otwórz Add-on Modules, a potem Install Module.
@@ -10,15 +22,13 @@ Tłumaczy broń palną, pancerz, broń do walki wręcz, 1001 gotowych Agentów o
 3. Włącz w świecie ten moduł oraz [Babele](https://foundryvtt.com/packages/babele).
 4. Ustaw w Foundry język polski.
 
-Interfejs systemu (karta Agenta, okna i komunikaty) nie jest częścią tego modułu. Jego tłumaczenie należy do samego systemu.
-
 ## Jak to działa
 Moduł nie dodaje osobnych kompendiów. Babele pokazuje polskie teksty w oryginalnych kompendiach systemu, więc liczby, ikony i odnośniki pochodzą zawsze z systemu. Przedmioty i Agenci skopiowani do świata przed włączeniem modułu zostają po angielsku.
 
 Atak `Unarmed Attack` celowo zachowuje angielską nazwę, bo system wyszukuje go po niej przy tworzeniu postaci.
 
 ## Kryptonimy operacji
-Kryptonim losuje makro „Wylosuj kryptonim operacji” z kompendium systemu albo polecenie `/operacja` na czacie. Generator odmienia słowa, na przykład „Czerwona Mgła” albo „Szept Cienia”.
+Kryptonim losuje makro „Wylosuj kryptonim operacji” z kompendium systemu albo polecenie `/operacja` na czacie.
 
 ## Dla osób rozwijających moduł
 Angielskie źródła są w `lang/en/compendium`, a tłumaczenia w `lang/pl/compendium`. Kontrola: `node narzedzia/sprawdz.mjs`. Po opublikowaniu wydania z tagiem, na przykład `v0.1`, automat dołącza `module.zip` i `module.json`.
