@@ -22,6 +22,12 @@ Moduł dodaje również polecenie `/operacja`, które losuje na czacie polski kr
 3. Włącz w świecie ten moduł oraz [Babele](https://foundryvtt.com/packages/babele).
 4. Ustaw w Foundry język polski.
 
+## Polecany moduł
+* [Polska wersja Foundry (Core)](https://foundryvtt.com/packages/PolishCore): polski interfejs samego Foundry VTT, [repozytorium](https://github.com/Lioheart/pl-core)
+
+## Inne moduły wspierane przez autora
+* [Polska wersja D&D 5e / 5.5e](https://foundryvtt.com/packages/dnd5e_pl): polskie tłumaczenie systemu D&D i kompendiów SRD, [repozytorium](https://github.com/Lioheart/lang-pl-dnd5)
+
 ## Jak to działa
 Moduł nie dodaje osobnych kompendiów. Babele pokazuje polskie teksty w oryginalnych kompendiach systemu, więc liczby, ikony i odnośniki pochodzą zawsze z systemu. Przedmioty i Agenci skopiowani do świata przed włączeniem modułu zostają po angielsku.
 
