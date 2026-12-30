@@ -7,7 +7,7 @@
 
 # Polska wersja Delta Green (kompendia)
 
-Spolszczenie kompendiów dołączonych do systemu [Delta Green](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system) dla Foundry VTT.
+Spolszczenie kompendiów dołączonych do systemu [Delta Green](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system) dla Foundry VTT. Działa z Foundry v14 i systemem w wersji 2.0.1.
 
 Po polsku są:
 * broń palna, broń do walki wręcz i pancerze
@@ -21,16 +21,6 @@ Kompendia są przetłumaczone w całości. Polski interfejs (karta Agenta, okna 
 ## Wymagane moduły
 * [Babele](https://foundryvtt.com/packages/babele): wyświetla polskie teksty w kompendiach, bez niego tłumaczenie nie działa
 * [Polska wersja Foundry (Core)](https://foundryvtt.com/packages/PolishCore) (zalecany): tłumaczy samo Foundry VTT, czyli menu, ustawienia i okna programu
-
-## Instalacja
-Potrzebujesz Foundry VTT v14 i systemu Delta Green 2.0.1. Jeśli nie masz Babele, Foundry samo zaproponuje jego instalację.
-
-1. W Foundry otwórz Add-on Modules, a potem Install Module.
-2. W polu Manifest URL wklej ten adres i kliknij Install:
-   ```
-   https://github.com/delgar89/delta-green-system-pl/releases/latest/download/module.json
-   ```
-3. Włącz w świecie ten moduł i Babele, a w ustawieniach wybierz język polski.
 
 ## Inne moduły
 * [Polska wersja D&D 5e / 5.5e](https://foundryvtt.com/packages/dnd5e_pl): tłumaczy system D&D i kompendia SRD
