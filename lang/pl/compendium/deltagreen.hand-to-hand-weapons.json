@@ -1,0 +1,70 @@
+{
+  "label": "Broń do walki wręcz",
+  "mapping": {
+    "name": "name",
+    "description": "system.description",
+    "relationship": "system.relationship",
+    "studyTime": "system.studyTime",
+    "activationTime": "system.activationTime",
+    "activationCosts": "system.activationCosts",
+    "language": "system.language",
+    "ammo": "system.ammo",
+    "range": "system.range",
+    "handlerNotes": "system.handlerNotes",
+    "disorder": "system.disorder",
+    "sanity_notes": "system.sanity.notes",
+    "learnedSanity_notes": "system.learnedSanity.notes"
+  },
+  "entries": {
+    "0gCwBTqSAbG9J20Y": {
+      "name": "Siekierka"
+    },
+    "77d2U7eSBn5AaQk7": {
+      "name": "Siekiera drwalska"
+    },
+    "DUJXpTwNqHJCqv6E": {
+      "name": "Miecz oburęczny",
+      "description": "<p>Wymaga dodatkowego szkolenia.</p>"
+    },
+    "JAhifOCkSG5Iwaeo": {
+      "name": "Kolba karabinu"
+    },
+    "OsW9m877sce0LdsO": {
+      "name": "Nóż"
+    },
+    "PkhlVFDhDUGqLdCW": {
+      "name": "Garota",
+      "description": "<p>Działa tylko z zaskoczenia. Jeśli atak się powiedzie, cel jest obezwładniony i nie może wydać żadnego dźwięku, a garota zadaje 1K6 obrażeń co rundę, dopóki cel się nie uwolni albo nie umrze. Garota wykonana z kevlaru może przeciąć elastyczne kajdanki.</p>"
+    },
+    "TumiVMIYL7uCGrJW": {
+      "name": "Kastet"
+    },
+    "TvswuYGnr0Mt6aAg": {
+      "name": "Sztylet bojowy"
+    },
+    "ZawdvRsFTJyB1SvW": {
+      "name": "Zamocowany bagnet"
+    },
+    "b9hKP3QHJPzk45YD": {
+      "name": "Miecz"
+    },
+    "bhdeIJZJA4JEi1iW": {
+      "name": "Włócznia"
+    },
+    "c7Vl2gFQ9Tz8uQbM": {
+      "name": "Pałka"
+    },
+    "n0e4gZfCWsfwHcQH": {
+      "name": "Maczuga"
+    },
+    "qEM7Gz7raecORkj0": {
+      "name": "Kij baseballowy"
+    },
+    "ryiBL4PoYTutSaZ5": {
+      "name": "Duży miecz"
+    },
+    "u5fnrg385Z79DUK6": {
+      "name": "Ciężka latarka"
+    }
+  }
+}

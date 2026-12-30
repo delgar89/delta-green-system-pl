@@ -1,0 +1,44 @@
+{
+  "label": "Pancerz",
+  "mapping": {
+    "name": "name",
+    "description": "system.description",
+    "relationship": "system.relationship",
+    "studyTime": "system.studyTime",
+    "activationTime": "system.activationTime",
+    "activationCosts": "system.activationCosts",
+    "language": "system.language",
+    "ammo": "system.ammo",
+    "range": "system.range",
+    "handlerNotes": "system.handlerNotes",
+    "disorder": "system.disorder",
+    "sanity_notes": "system.sanity.notes",
+    "learnedSanity_notes": "system.learnedSanity.notes"
+  },
+  "entries": {
+    "0iBS0OdEMPN6WTsu": {
+      "name": "Kask szturmowy",
+      "description": "<p>Dodaje swój współczynnik Pancerza do innego pancerza. Skuteczny tylko przeciwko broni białej, broni rzucanej i atakom bez broni. Nie można go ukryć.</p>"
+    },
+    "3PqRqzKL6Y3G3N0r": {
+      "name": "Kamizelka kevlarowa",
+      "description": "<p>Jeśli jest noszona pod ubraniem wierzchnim, zauważenie jej wymaga udanego testu Czujności.</p>"
+    },
+    "W9gc014kriVkUpxq": {
+      "name": "Wzmacniana kamizelka kevlarowa",
+      "description": "<p>Jeśli jest noszona pod ubraniem wierzchnim, zauważenie jej wymaga udanego testu Czujności z premią +20%.</p>"
+    },
+    "Yc0n7fZZJaDKW7J1": {
+      "name": "Taktyczny pancerz osobisty",
+      "description": "<p>Nie można go ukryć.</p>"
+    },
+    "h8KAJDpLe03y2qWK": {
+      "name": "Hełm kevlarowy",
+      "description": "<p>Dodaje swój współczynnik Pancerza do innego pancerza. Nie można go ukryć.</p>"
+    },
+    "oYJsYalfaNchDt34": {
+      "name": "Kombinezon saperski",
+      "description": "<p>Zawiera już hełm. Nie można go ukryć.</p>"
+    }
+  }
+}

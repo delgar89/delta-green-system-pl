@@ -1,0 +1,60 @@
+{
+  "label": "Broń palna",
+  "mapping": {
+    "name": "name",
+    "description": "system.description",
+    "relationship": "system.relationship",
+    "studyTime": "system.studyTime",
+    "activationTime": "system.activationTime",
+    "activationCosts": "system.activationCosts",
+    "language": "system.language",
+    "ammo": "system.ammo",
+    "range": "system.range",
+    "handlerNotes": "system.handlerNotes",
+    "disorder": "system.disorder",
+    "sanity_notes": "system.sanity.notes",
+    "learnedSanity_notes": "system.learnedSanity.notes"
+  },
+  "entries": {
+    "0Gz1jcY28Psezqrv": {
+      "name": "Pistolet maszynowy (SMG)",
+      "description": "<p><strong>DOSTĘP OGRANICZONY, JEŚLI MOŻE STRZELAĆ OGNIEM CIĄGŁYM.</strong> Użyj współczynnika Śmiertelności, jeśli strzelasz seriami.</p>\n<p>Przykłady: 5,7×28 mm, 9×19 mm, .45 ACP: B&amp;T MP9, FN P90, H&amp;K MP5, IMI Uzi, KRISS Vector, MAC-Ingram M10.</p>"
+    },
+    "42sHG2tugOGgtFLK": {
+      "name": "Lekki karabin albo karabinek",
+      "description": "<p>Użyj współczynnika Śmiertelności (10%), jeśli strzelasz seriami. Cięższe naboje zadają 1K12+1 obrażeń.</p>"
+    },
+    "5JoNQn7l3KiOAHlE": {
+      "name": "Ciężki karabin",
+      "description": "<p>Użyj współczynnika Śmiertelności (10%), jeśli strzelasz seriami.</p>\n<p><strong>DOSTĘP OGRANICZONY, JEŚLI MOŻE STRZELAĆ OGNIEM CIĄGŁYM.</strong> Przykłady: 7,62 mm NATO, 7,62×54 mm, .30-06:</p>\n<p>H&amp;K G3, FN FAL, SWD, M1 Garand, Remington Model 700 (M24).</p>"
+    },
+    "7TSuCYbhLeHIRpod": {
+      "name": "Pistolet małego kalibru",
+      "description": "<p>Pojemność rewolweru: 6. Przykłady: .22 LR, .32 ACP, .380 ACP, .38 Special: S&amp;W Model 36 Chief’s Special, Walther PPK.</p>"
+    },
+    "DruzlEXzmEMSwoSq": {
+      "name": "Strzelba (breneka)",
+      "description": "<p>Przykłady (kaliber 12): Mossberg Model 500, Remington Model 870, Ruger Red Label. Pojemność dubeltówki: 2.</p>"
+    },
+    "Zh1TVVNUFBxfxAOc": {
+      "name": "Strzelba (śrut)",
+      "description": "<p>Pełne obrażenia do 20 m, 2K6 od 21 do 50 m, 1K6 powyżej 50 m.</p>\n<p>Przykłady (kaliber 12): Mossberg Model 500, Remington Model 870, Ruger Red Label. Pojemność dubeltówki: 2.</p>"
+    },
+    "ccNHepyVZVb6p49U": {
+      "name": "Bardzo ciężki karabin",
+      "description": "<p>Użyj współczynnika Śmiertelności (10%), jeśli strzelasz seriami. Cięższe naboje zadają 1K12+1 obrażeń.</p>"
+    },
+    "mvGLbgOB9TeGBfhr": {
+      "name": "Pistolet dużego kalibru",
+      "description": "<p>Pojemność rewolweru: 6. Przykłady: 10×25 mm Auto, .357 Magnum, .44 Magnum, .50 AE: Colt Delta Elite, Glock 20, S&amp;W Model 13.</p>"
+    },
+    "oQhWip2JTJYY18fS": {
+      "name": "Strzelba (pocisk „nieostry”)",
+      "description": "<p>Trafienie ogłusza cel (oprócz zadania obrażeń).</p>"
+    },
+    "xb73X4SjsbuYs4D7": {
+      "name": "Pistolet średniego kalibru",
+      "description": "<p>Pojemność rewolweru: 6. Przykłady: 9×19 mm, .40 S&amp;W, .45 ACP: Beretta Mod 92FS (M9), Colt M1911A1, Glock 17, Glock 22.</p>"
+    }
+  }
+}

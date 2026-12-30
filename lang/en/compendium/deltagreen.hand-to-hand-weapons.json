@@ -1,0 +1,72 @@
+{
+  "label": "Hand-to-Hand Weapons",
+  "mapping": {
+    "description": "system.description",
+    "relationship": "system.relationship",
+    "studyTime": "system.studyTime",
+    "activationTime": "system.activationTime",
+    "activationCosts": "system.activationCosts",
+    "language": "system.language",
+    "ammo": "system.ammo",
+    "range": "system.range",
+    "handlerNotes": "system.handlerNotes",
+    "disorder": "system.disorder",
+    "sanity_notes": "system.sanity.notes",
+    "learnedSanity_notes": "system.learnedSanity.notes"
+  },
+  "entries": {
+    "0gCwBTqSAbG9J20Y": {
+      "name": "Hatchet"
+    },
+    "77d2U7eSBn5AaQk7": {
+      "name": "Wood Axe"
+    },
+    "DUJXpTwNqHJCqv6E": {
+      "name": "Two-handed Sword",
+      "description": "<p>Requires special training</p>"
+    },
+    "JAhifOCkSG5Iwaeo": {
+      "name": "Rifle Butt"
+    },
+    "JQEMyFfCHx38gupS": {
+      "name": "Unarmed Attack"
+    },
+    "OsW9m877sce0LdsO": {
+      "name": "Knife"
+    },
+    "PkhlVFDhDUGqLdCW": {
+      "name": "Garotte",
+      "description": "<p>Works only from surprise. If it succeeds, the target is pinned and cannot make a sound, and the garrote does 1D6 damage per round until the target escapes or dies. A garotte made from Kevlar can cut through flexible cuffs.</p>"
+    },
+    "TumiVMIYL7uCGrJW": {
+      "name": "Brass Knuckles"
+    },
+    "TvswuYGnr0Mt6aAg": {
+      "name": "Combat Dagger"
+    },
+    "ZawdvRsFTJyB1SvW": {
+      "name": "Fixed Bayonet"
+    },
+    "b9hKP3QHJPzk45YD": {
+      "name": "Sword"
+    },
+    "bhdeIJZJA4JEi1iW": {
+      "name": "Spear"
+    },
+    "c7Vl2gFQ9Tz8uQbM": {
+      "name": "Baton"
+    },
+    "n0e4gZfCWsfwHcQH": {
+      "name": "Club"
+    },
+    "qEM7Gz7raecORkj0": {
+      "name": "Baseball Bat"
+    },
+    "ryiBL4PoYTutSaZ5": {
+      "name": "Large Sword"
+    },
+    "u5fnrg385Z79DUK6": {
+      "name": "Flashlight (Heavy)"
+    }
+  }
+}

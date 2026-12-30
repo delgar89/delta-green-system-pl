@@ -1,0 +1,43 @@
+{
+  "label": "Armor",
+  "mapping": {
+    "description": "system.description",
+    "relationship": "system.relationship",
+    "studyTime": "system.studyTime",
+    "activationTime": "system.activationTime",
+    "activationCosts": "system.activationCosts",
+    "language": "system.language",
+    "ammo": "system.ammo",
+    "range": "system.range",
+    "handlerNotes": "system.handlerNotes",
+    "disorder": "system.disorder",
+    "sanity_notes": "system.sanity.notes",
+    "learnedSanity_notes": "system.learnedSanity.notes"
+  },
+  "entries": {
+    "0iBS0OdEMPN6WTsu": {
+      "name": "Helmet, Riot",
+      "description": "<p>Adds its Armor Rating to any other armor.&nbsp; Effective only against melee weapons, thrown weapons, and unarmed attacks.&nbsp; Cannot be concealed.</p>"
+    },
+    "3PqRqzKL6Y3G3N0r": {
+      "name": "Kevlar Vest",
+      "description": "<p>If worn below outer garments, noticing it requires an alertness test.</p>"
+    },
+    "W9gc014kriVkUpxq": {
+      "name": "Reinforced Kevlar Vest",
+      "description": "<p>If worn below outer garments, noticing it requires an Alertness test at +20%.</p>"
+    },
+    "Yc0n7fZZJaDKW7J1": {
+      "name": "Tactical Body Armor",
+      "description": "<p>Cannot be concealed.</p>"
+    },
+    "h8KAJDpLe03y2qWK": {
+      "name": "Helmet, Kevlar",
+      "description": "<p>Adds its Armor Rating to any other armor. Cannot be concealed.&nbsp;</p>"
+    },
+    "oYJsYalfaNchDt34": {
+      "name": "Bomb Suit",
+      "description": "<p>Already includes a helmet.&nbsp; Cannot be concealed.</p>"
+    }
+  }
+}

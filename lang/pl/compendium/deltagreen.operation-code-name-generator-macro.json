@@ -1,0 +1,13 @@
+{
+  "label": "Generator kryptonimów operacji: makro",
+  "mapping": {
+    "name": "name",
+    "command": "command"
+  },
+  "entries": {
+    "YWm6lbQwW2la81fc": {
+      "name": "Wylosuj kryptonim operacji",
+      "command": "await game.modules.get('delta-green-system-pl').api.operacja();"
+    }
+  }
+}
