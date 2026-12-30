@@ -5,7 +5,7 @@
 ![Installs](https://img.shields.io/github/downloads/delgar89/delta-green-system-pl/module.zip?color=purple&label=Installs&displayAssetName=false)
 [![Forge Installs](https://img.shields.io/badge/dynamic/json?label=Forge%20Installs&query=package.installs&suffix=%25&url=https%3A%2F%2Fforge-vtt.com%2Fapi%2Fbazaar%2Fpackage%2Fdelta-green-system-pl&colorB=4aa94a)](https://forge-vtt.com/bazaar#package=delta-green-system-pl)
 
-# Polskie tłumaczenie kompendiów systemu Delta Green
+# Polska wersja Delta Green (kompendia)
 
 Spolszczenie kompendiów dołączonych do systemu [Delta Green](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system) dla Foundry VTT.
 

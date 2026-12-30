@@ -1,7 +1,7 @@
 {
   "id": "delta-green-system-pl",
-  "title": "Delta Green PL: kompendia systemu",
-  "description": "Polskie tłumaczenie kompendiów systemu Delta Green: broń palna, pancerz, broń do walki wręcz, gotowi Agenci i generator kryptonimów operacji. Wymaga modułu Babele.",
+  "title": "Polska wersja Delta Green (kompendia)",
+  "description": "Polskie tłumaczenie kompendiów systemu Delta Green: broń, pancerze, gotowi Agenci i generator kryptonimów operacji. Wymaga modułu Babele.",
   "version": "vDev",
   "authors": [
     {
