@@ -35,6 +35,6 @@ Potrzebujesz Foundry VTT v14 z językiem ustawionym na polski i systemu Delta Gr
 ## Autorzy i prawa
 Tłumaczenie jest dziełem [delgar89](https://github.com/delgar89).
 
-Dziękuję autorom systemu Delta Green dla Foundry VTT, w tym TheLastScrub i jalensailin. Gotowi Agenci pochodzą z generatora [DGGen](https://github.com/jimstorch/DGGen) autorstwa jimstorch, a tabele kryptonimów są autorstwa Travern. Licencja systemu jest w pliku `LICENSE-system.txt`.
+Dziękuję autorom systemu Delta Green dla Foundry VTT, w tym [TheLastScrub](https://github.com/TheLastScrub) i [jalensailin](https://github.com/jalensailin). Gotowi Agenci pochodzą z generatora [DGGen](https://github.com/jimstorch/DGGen) autorstwa [jimstorch](https://github.com/jimstorch), a tabele kryptonimów są autorstwa [Travern](https://www.reddit.com/user/Travern). Licencja systemu jest w pliku [LICENSE-system.txt](LICENSE-system.txt).
 
 To nieoficjalny, darmowy projekt fanowski. Delta Green jest własnością Delta Green Partnership.
