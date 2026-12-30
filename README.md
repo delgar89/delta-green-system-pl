@@ -29,6 +29,6 @@ Kompendia są przetłumaczone w całości. Polski interfejs (karta Agenta, okna 
 
 ## Podziękowania i prawa
 
-Dziękuję autorom systemu Delta Green dla Foundry VTT, w tym [TheLastScrub](https://github.com/TheLastScrub) i [jalensailin](https://github.com/jalensailin). Gotowi Agenci pochodzą z generatora [DGGen](https://github.com/jimstorch/DGGen) autorstwa [jimstorch](https://github.com/jimstorch), a tabele kryptonimów opierają się na tabelach z konta [Travern](https://www.reddit.com/user/Travern) na Reddicie. Licencja systemu jest w pliku [LICENSE-system.txt](LICENSE-system.txt).
+Dziękuję autorom systemu Delta Green dla Foundry VTT, w tym [TheLastScrub](https://github.com/TheLastScrub) i [jalensailin](https://github.com/jalensailin). Gotowi Agenci pochodzą z generatora [DGGen](https://github.com/jimstorch/DGGen) autorstwa [jimstorch](https://github.com/jimstorch). Licencja systemu jest w pliku [LICENSE-system.txt](LICENSE-system.txt).
 
 To nieoficjalny, darmowy projekt fanowski. Delta Green jest własnością Delta Green Partnership.
