@@ -32,3 +32,7 @@ Kompendia są przetłumaczone w całości. Polski interfejs (karta Agenta, okna 
 Dziękuję autorom systemu Delta Green dla Foundry VTT, w tym [TheLastScrub](https://github.com/TheLastScrub) i [jalensailin](https://github.com/jalensailin). Gotowi Agenci pochodzą z generatora [DGGen](https://github.com/jimstorch/DGGen) autorstwa [jimstorch](https://github.com/jimstorch). Licencja systemu jest w pliku [LICENSE-system.txt](LICENSE-system.txt).
 
 To nieoficjalny, darmowy projekt fanowski. Delta Green jest własnością Delta Green Partnership.
+
+## In English
+
+This is a free, unofficial Polish translation of the compendia included with the Delta Green system for Foundry VTT: weapons, armor, pregenerated Agents and code name tables. It requires the official system and the Babele module. It contains no artwork. Delta Green is the property of the Delta Green Partnership.
