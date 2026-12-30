@@ -19,7 +19,7 @@ Kryptonim wylosujesz makrem „Wylosuj kryptonim operacji” z kompendium system
 Kompendia są przetłumaczone w całości. Interfejs systemu nie należy do tego modułu, a jego pełne tłumaczenie [czeka na dodanie do systemu](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/pull/480).
 
 ## Instalacja
-Potrzebujesz Foundry VTT v14 z językiem ustawionym na polski i systemu Delta Green 2.0.1. Moduł korzysta też z [Babele](https://foundryvtt.com/packages/babele), ale jeśli go nie masz, Foundry samo zaproponuje jego instalację.
+Potrzebujesz Foundry VTT v14 z językiem ustawionym na polski i systemu Delta Green 2.0.1. Moduł wymaga [Babele](https://foundryvtt.com/packages/babele), ale jeśli go nie masz, Foundry samo zaproponuje jego instalację. Zalecana jest też [Polska wersja Foundry (Core)](https://foundryvtt.com/packages/PolishCore), dzięki której po polsku jest również samo Foundry.
 
 1. W Foundry otwórz Add-on Modules, a potem Install Module.
 2. W polu Manifest URL wklej ten adres i kliknij Install:
@@ -29,7 +29,6 @@ Potrzebujesz Foundry VTT v14 z językiem ustawionym na polski i systemu Delta Gr
 3. Włącz w świecie ten moduł i Babele.
 
 ## Zobacz też
-* [Polska wersja Foundry (Core)](https://foundryvtt.com/packages/PolishCore): polski interfejs samego Foundry VTT, polecany do tego modułu
 * [Polska wersja D&D 5e / 5.5e](https://foundryvtt.com/packages/dnd5e_pl): inny moduł wspierany przez autora, z systemem D&D i kompendiami SRD
 
 ## Podziękowania i prawa
