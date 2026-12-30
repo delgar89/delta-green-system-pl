@@ -16,14 +16,11 @@ Po polsku są:
 
 Kryptonim wylosujesz makrem „Wylosuj kryptonim operacji” z kompendium systemu albo poleceniem `/operacja` na czacie.
 
-## Wymagania
-* **System gry:** `deltagreen` v2.0.1
-* **Foundry VTT:** v14, język ustawiony na polski
-* **Moduł:** [Babele](https://foundryvtt.com/packages/babele) v2.9.0+
-
-Babele nie musisz szukać osobno. Jeśli go nie masz, Foundry samo zaproponuje jego instalację razem z tym modułem.
+Kompendia są przetłumaczone w całości. Interfejs systemu nie należy do tego modułu, a jego pełne tłumaczenie [czeka na dodanie do systemu](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/pull/480).
 
 ## Instalacja
+Potrzebujesz Foundry VTT v14 z językiem ustawionym na polski i systemu Delta Green 2.0.1. Moduł korzysta też z [Babele](https://foundryvtt.com/packages/babele), ale jeśli go nie masz, Foundry samo zaproponuje jego instalację.
+
 1. W Foundry otwórz Add-on Modules, a potem Install Module.
 2. W polu Manifest URL wklej ten adres i kliknij Install:
    ```
@@ -31,20 +28,13 @@ Babele nie musisz szukać osobno. Jeśli go nie masz, Foundry samo zaproponuje j
    ```
 3. Włącz w świecie ten moduł i Babele.
 
-## Status tłumaczenia
-* **Kompendia systemu:** gotowe w 100%
-* **Interfejs systemu:** nie należy do tego modułu, pełne tłumaczenie [czeka na dodanie do systemu](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/pull/480)
+## Zobacz też
+* [Polska wersja Foundry (Core)](https://foundryvtt.com/packages/PolishCore): polski interfejs samego Foundry VTT, polecany do tego modułu
+* [Polska wersja D&D 5e / 5.5e](https://foundryvtt.com/packages/dnd5e_pl): inny moduł wspierany przez autora, z systemem D&D i kompendiami SRD
 
-## Polecany moduł
-* [Polska wersja Foundry (Core)](https://foundryvtt.com/packages/PolishCore): polski interfejs samego Foundry VTT
-
-## Inne moduły wspierane przez autora
-* [Polska wersja D&D 5e / 5.5e](https://foundryvtt.com/packages/dnd5e_pl): polskie tłumaczenie systemu D&D i kompendiów SRD
-
-## Autorzy
+## Autorzy i prawa
 Tłumaczenie jest dziełem [delgar89](https://github.com/delgar89).
 
-Dziękuję autorom systemu Delta Green dla Foundry VTT, w tym TheLastScrub i jalensailin. Gotowi Agenci pochodzą z generatora [DGGen](https://github.com/jimstorch/DGGen) autorstwa jimstorch, a tabele kryptonimów są autorstwa Travern.
+Dziękuję autorom systemu Delta Green dla Foundry VTT, w tym TheLastScrub i jalensailin. Gotowi Agenci pochodzą z generatora [DGGen](https://github.com/jimstorch/DGGen) autorstwa jimstorch, a tabele kryptonimów są autorstwa Travern. Licencja systemu jest w pliku `LICENSE-system.txt`.
 
-## Prawa
-To nieoficjalny, darmowy projekt fanowski. Delta Green jest własnością Delta Green Partnership, a prawa do polskich opisów mają ich właściciele. Licencja systemu jest w pliku `LICENSE-system.txt`.
+To nieoficjalny, darmowy projekt fanowski. Delta Green jest własnością Delta Green Partnership.
