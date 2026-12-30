@@ -36,9 +36,6 @@ Atak `Unarmed Attack` celowo zachowuje angielską nazwę, bo system wyszukuje go
 ## Kryptonimy operacji
 Kryptonim losuje makro „Wylosuj kryptonim operacji” z kompendium systemu albo polecenie `/operacja` na czacie.
 
-## Dla osób rozwijających moduł
-Angielskie źródła są w `lang/en/compendium`, a tłumaczenia w `lang/pl/compendium`. Kontrola: `node narzedzia/sprawdz.mjs`. Po opublikowaniu wydania z tagiem, na przykład `v0.1`, automat dołącza `module.zip` i `module.json`.
-
 ## Prawa
 To nieoficjalny, darmowy projekt fanowski.
 
