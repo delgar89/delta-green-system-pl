@@ -21,9 +21,14 @@ Kryptonim wylosujesz makrem „Wylosuj kryptonim operacji” z kompendium system
 * **Foundry VTT:** v14, język ustawiony na polski
 * **Moduł:** [Babele](https://foundryvtt.com/packages/babele) v2.9.0+
 
+Babele nie musisz szukać osobno. Jeśli go nie masz, Foundry samo zaproponuje jego instalację razem z tym modułem.
+
 ## Instalacja
 1. W Foundry otwórz Add-on Modules, a potem Install Module.
-2. W polu Manifest URL wklej: `https://github.com/delgar89/delta-green-system-pl/releases/latest/download/module.json`
+2. W polu Manifest URL wklej ten adres i kliknij Install:
+   ```
+   https://github.com/delgar89/delta-green-system-pl/releases/latest/download/module.json
+   ```
 3. Włącz w świecie ten moduł i Babele.
 
 ## Status tłumaczenia
@@ -36,6 +41,10 @@ Kryptonim wylosujesz makrem „Wylosuj kryptonim operacji” z kompendium system
 ## Inne moduły wspierane przez autora
 * [Polska wersja D&D 5e / 5.5e](https://foundryvtt.com/packages/dnd5e_pl): polskie tłumaczenie systemu D&D i kompendiów SRD
 
-## Prawa
+## Autorzy
+Tłumaczenie przygotował [delgar89](https://github.com/delgar89).
 
-Delta Green jest znakiem towarowym i własnością Delta Green Partnership. Licencja systemu, z którego pochodzą angielskie teksty, jest w pliku `LICENSE-system.txt`.
+Dziękuję autorom systemu Delta Green dla Foundry VTT, w tym TheLastScrub i jalensailin. Gotowi Agenci pochodzą z generatora, który stworzył jimstorch, a tabele kryptonimów przygotował Travern.
+
+## Prawa
+To nieoficjalny, darmowy projekt fanowski. Delta Green jest własnością Delta Green Partnership, a prawa do polskich opisów mają ich właściciele. Licencja systemu jest w pliku `LICENSE-system.txt`.
